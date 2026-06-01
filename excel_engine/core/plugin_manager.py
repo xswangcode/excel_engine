@@ -1,3 +1,4 @@
+from excel_engine.exceptions import PluginNotFoundError
 
 
 class PluginManager:
@@ -19,7 +20,7 @@ class PluginManager:
         执行插件
         """
         if name not in self.plugins:
-            raise Exception(f"插件不存在: {name}")
+            raise PluginNotFoundError(f"插件不存在: {name}")
 
         return self.plugins[name].process(df)
 

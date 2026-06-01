@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 分发/打包
+*.egg-info/
+*.egg
+dist/
+build/
+
+# pytest 缓存
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/

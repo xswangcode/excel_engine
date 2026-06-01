@@ -1,12 +1,12 @@
 from excel_engine.core.engine import ExcelEngine
+from excel_engine.utils.loader import load_entry_points_plugins
 
 
 def test_entry_points_loading():
     engine = ExcelEngine()
 
-    engine.load_entry_points_plugins()
+    load_entry_points_plugins(engine.manager)
 
-    plugins = engine.manager.list_plugins()
+    plugins = engine.list_plugins()
 
-    # 只要系统没有报错即可
     assert isinstance(plugins, list)

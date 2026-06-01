@@ -1,5 +1,6 @@
-from excel_engine.core.base import BasePlugin
 import pandas as pd
+
+from excel_engine.core.base import BasePlugin
 
 
 class FinancePlugin(BasePlugin):
@@ -25,5 +26,3 @@ class FinancePlugin(BasePlugin):
         df["冲高回落"] = (upper / rng > 0.4) & ((close - low) / rng < 0.4)
 
         return df
-    
-print("FinancePlugin 加载成功")
