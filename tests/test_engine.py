@@ -1,6 +1,6 @@
 import pandas as pd
+from excel_engine.constants import PLUGIN_FINANCE
 from excel_engine.core.engine import ExcelEngine
-from excel_engine.plugins.finance_plugin import FinancePlugin
 
 
 def test_engine_run_plugin():
@@ -14,6 +14,6 @@ def test_engine_run_plugin():
     })
 
     engine.df = df
-    result = engine.run("finance")
+    result = engine.run(PLUGIN_FINANCE)
 
     assert "冲高回落" in result.columns

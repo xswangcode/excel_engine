@@ -1,5 +1,6 @@
 import pandas as pd
 
+from excel_engine.constants import PLUGIN_FINANCE
 from excel_engine.core.base import BasePlugin
 
 
@@ -8,7 +9,7 @@ class FinancePlugin(BasePlugin):
     示例：金融插件（冲高回落）
     """
 
-    name = "finance"
+    name = PLUGIN_FINANCE
 
     def process(self, df: pd.DataFrame) -> pd.DataFrame:
 
